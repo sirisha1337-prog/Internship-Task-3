@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Quiz Challenge</title>
+
+<link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <h2>🚀Task-3</h2>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1>🚀 Smart Quiz Challenge</h1>
+    <p>Test your knowledge and enjoy fun jokes.</p>
+    <button onclick="startQuiz()">Start Quiz</button>
+</section>
+
+<section class="stats">
+    <div class="card">
+        <h2>100+</h2>
+        <p>Questions</p>
+    </div>
+
+    <div class="card">
+        <h2>10+</h2>
+        <p>Categories</p>
+    </div>
+
+    <div class="card">
+        <h2>500+</h2>
+        <p>Users</p>
+    </div>
+
+    <div class="card">
+        <h2>24/7</h2>
+        <p>Available</p>
+    </div>
+</section>
+
+<section id="categories" class="categories">
+    <h2>📚 Quiz Categories</h2>
+
+    <div class="grid">
+
+        <div class="grid-card">💻 Programming</div>
+        <div class="grid-card">🔬 Science</div>
+        <div class="grid-card">🌍 Geography</div>
+        <div class="grid-card">📖 History</div>
+        <div class="grid-card">⚽ Sports</div>
+        <div class="grid-card">🎬 Movies</div>
+
+    </div>
+</section>
+
+<section class="features">
+    <h2>✨ Features</h2>
+
+    <div class="feature-grid">
+
+        <div class="feature">
+            <h3>⚡ Fast Quiz</h3>
+            <p>Quick and responsive experience.</p>
+        </div>
+
+        <div class="feature">
+            <h3>🎯 Score Tracking</h3>
+            <p>Track your performance easily.</p>
+        </div>
+
+        <div class="feature">
+            <h3>😂 Joke Rewards</h3>
+            <p>Enjoy random jokes after quizzes.</p>
+        </div>
+
+    </div>
+</section>
+
+<div id="quiz" class="container">
+
+    <div class="progress-container">
+        <div id="progressBar"></div>
+    </div>
+
+    <div class="quiz-box">
+        <h2 id="question">Question Loading...</h2>
+
+        <div id="answers"></div>
+
+        <button id="nextBtn">Next Question</button>
+    </div>
+
+    <div id="result" class="result"></div>
+
+    <div class="api-section">
+        <h2>😂 Random Joke Generator</h2>
+        <button onclick="getJoke()">Get Joke</button>
+        <p id="joke">Click button to get a joke.</p>
+    </div>
+
+</div>
+
+<section class="feedback">
+    <h2>⭐ Feedback</h2>
+
+    <input type="text" id="feedbackInput" placeholder="Enter feedback">
+
+    <button onclick="saveFeedback()">Submit</button>
+
+    <ul id="feedbackList"></ul>
+</section>
+
+<footer id="contact">
+    <h3>Connect With Me</h3>
+
+    <a href="https://github.com/sirisha1337-prog" target="_blank">
+        GitHub
+    </a>
+
+    <p>© 2026 Smart Quiz App</p>
+</footer>
+
+<script src="script3.js"></script>
+
+</body>
+</html>
